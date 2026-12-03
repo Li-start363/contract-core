@@ -12,5 +12,6 @@
 - [x] examples/ minimal reproducible demo (end-to-end in 5 minutes) (2026-11-20 recheck: run_demo.sh ran through)
 - [x] Sanitization recheck: grep proper nouns / paths / accounts = 0 (2026-11-20 recheck: /Users/, ll-player, sk-/tp- key shapes, AutoDL, 127.0.0.1 all zero hits repo-wide (except .git))
 - [x] Clean git history, LICENSE, README badges (2026-11-20 recheck: LICENSE (MIT) present, badges present, commit messages semantically readable)
+- [x] Update 2026-12-03 (decision-layer discipline): docs/decision-layers.md added, contracts/template-task-book.md gained the 3 mandatory front sections, README gained the linking section; the measured 5-clause contract text is untouched (contracts/contract-core.md byte-identical); sanitization recheck = 0 hits for /Users/, ll-player, sk-/tp- key shapes, AutoDL, 127.0.0.1 outside this checklist's own quotation line; no pitfall entries added (count stays 28)
 ## Gate rule
 Any item not green = no push (contract core: rules before results). The push is performed by the user.
