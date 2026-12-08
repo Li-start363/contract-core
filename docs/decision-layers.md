@@ -125,3 +125,18 @@ Division of labor in the other direction: the external brain may be the **judge 
 | Three front sections for a second brain | delegated decisions stay on rails | package prep |
 
 Rules before results: freeze the rules (criteria, thresholds, check order) **before** the run, and let the results be what they are.
+
+## 9. Six patches for the decision layer (2026-12-08, from a dual-brain review)
+
+> Source: a decision package reviewed by a second brain; both sides scored the proposal with the five-dimension card (5/5/5/5/5). These are **practice conventions, not measured claims**.
+
+1. **Decision artifacts and overturn conditions.** Every claim that constrains downstream work leaves one structured line: `id / choice and reason / evidence location / what would overturn it / acceptance condition`. When new evidence triggers the overturn condition, return to that id and re-decide. If a single error would change the paper-level claim, escalate directly — no need to collect votes.
+2. **Independent review and a "pending" exit.** Both brains first lock their own judgment, evidence location, and reason; then co-judge item by item. If a disagreement on "must fix" lacks key evidence, mark it **pending** and state what is missing; that item is deferred while the rest proceed.
+3. **Execution acceptance gate.** Machine checks verify version, location, fields, and back-links. The question "does the revised claim still stand on the evidence" is re-checked by a reviewer against the original evidence. Machine + absolute path + byte count prove that a **file exists**; a section/line or figure anchor lets a human check the **specific claim**. Both layers are required.
+4. **Cross-session recovery.** The status box / handoff note keeps four fields: `current manuscript version / last effective ruling / open items / next action`. On resume, check the version first; if the relevant section has changed, re-open only the affected ruling.
+5. **Failure statistics.** Reuse the repeat-offender log. Tag every rework with its cause (spec omission / execution deviation / evidence change). Escalate by **independent occurrence count**; multi-round churn on one still-open defect counts as rework cost but **is not counted twice** (this prevents a false third-strike hard fail).
+6. **Pre-registration for decision/execution mix changes.** In daily work, keep the two accounts separate. If the decision/execution mix is to be changed, pre-register comparable tasks, a quality floor for rulings, total tokens including rework, and a rollback condition. If the quality floor breaks, roll back even when the first round saved tokens. No such comparison is run by default.
+
+**Not doing:** no weighted total over the four routing questions; no sixth scoring dimension; no standing third reviewer; no elevation of journal-style phrases into hard submission rules; no filling of cross-language/field quotas; no double-blind pre-registration for cheap word edits.
+
+**Already landed elsewhere:** the review framework v1.3 carries two of these as concrete patches — a "how to judge it after the fix" acceptance line for every "must fix", and the blind-first ordering with sample-library positioning.
